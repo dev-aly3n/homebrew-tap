@@ -3,8 +3,8 @@ class Aipager < Formula
 
   desc "Telegram remote-control daemon for Claude Code CLI sessions"
   homepage "https://github.com/dev-aly3n/aipager"
-  url "https://files.pythonhosted.org/packages/32/82/2ecd5e30425c196200a4a97faed0b56d52187942619fb36d2530b079dd3c/aipager-1.4.1.tar.gz"
-  sha256 "27fd46db5056d97980b93fbfe628c1bb7f470931509efffad6d848fd25d4e0ee"
+  url "https://files.pythonhosted.org/packages/e5/b5/0286276bff455ed56a5488b59fa32be30b4e3406b33ba82af2e136e4fdb8/aipager-1.4.2.tar.gz"
+  sha256 "3460b4e84331c59ba83ab283c16d658c27ba2134ed70bf0e3ee7021fa85d923d"
   license "MIT"
 
   depends_on "python@3.12"
@@ -71,8 +71,8 @@ class Aipager < Formula
   end
 
   resource "markdown-it-py" do
-    url "https://files.pythonhosted.org/packages/06/ff/7841249c247aa650a76b9ee4bbaeae59370dc8bfd2f6c01f3630c35eb134/markdown_it_py-4.2.0.tar.gz"
-    sha256 "04a21681d6fbb623de53f6f364d352309d4094dd4194040a10fd51833e418d49"
+    url "https://files.pythonhosted.org/packages/16/fc/cee2c45553c9a9bf77d8b0c391560c556d7ed756b1f0bb35eb5d48db09ea/markdown_it_py-4.3.0.tar.gz"
+    sha256 "91a58fa5b72c71a40cf7177250fd767480d7a2bb3ac426ccfb76fb90305fdaaa"
   end
 
   resource "mdurl" do
