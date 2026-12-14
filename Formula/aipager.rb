@@ -3,8 +3,8 @@ class Aipager < Formula
 
   desc "Telegram remote-control daemon for Claude Code CLI sessions"
   homepage "https://github.com/dev-aly3n/aipager"
-  url "https://files.pythonhosted.org/packages/d1/8b/48ee3845f5384b9ddb98896f0fab749200b60e2253ebc78a2a43960f5063/aipager-1.9.0.tar.gz"
-  sha256 "b85deea9ff67352ca7ec15ceea9c9a27560128ebaf8e0b32e586530c7b53d166"
+  url "https://files.pythonhosted.org/packages/26/46/2454e6581fd6de5f538c48c08cb10096066fd9ab457d7ae0ec9e5a81c559/aipager-1.10.0.tar.gz"
+  sha256 "bc5aafff1a07cb747142a6c3fe98fcc94d98f0e8445d0a73b9328277f9dcc035"
   license "MIT"
 
   depends_on "python@3.12"
@@ -66,8 +66,8 @@ class Aipager < Formula
   end
 
   resource "idna" do
-    url "https://files.pythonhosted.org/packages/7b/f2/49de8a3ad60ecb57466235a74f9446cf644604ae187b9d8bde736ba95a62/idna-3.21.tar.gz"
-    sha256 "13c8b14853c5c336eaab526f3390817e9c8fcd8fa175abdd1a7480a5c94f99cb"
+    url "https://files.pythonhosted.org/packages/f4/93/83426e4c44739bb1a111a50d9bbb4a6153da9626b0a662a5abf646d95a02/idna-3.22.tar.gz"
+    sha256 "136575f565152762663bf6bd8c7f11b78fc2e31c9b7bc2305c5a7bc61b7788ed"
   end
 
   resource "markdown-it-py" do
