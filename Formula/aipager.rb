@@ -3,8 +3,8 @@ class Aipager < Formula
 
   desc "Telegram remote-control daemon for Claude Code CLI sessions"
   homepage "https://github.com/dev-aly3n/aipager"
-  url "https://files.pythonhosted.org/packages/72/cf/b6b98aa0249a21ff45c1971d3dc20a102cf8422885084dc01cdd1607bf48/aipager-1.10.2.tar.gz"
-  sha256 "d9bce706e1a2b924ed58d9bc35a2941eb722d9378612dd8a531edef9fa755ec5"
+  url "https://files.pythonhosted.org/packages/13/38/bef80f5a9d29fc952f0fb95e2d0a966e6bdace4b4a2c65cc919376895540/aipager-1.10.3.tar.gz"
+  sha256 "657967861335ae0dd77924ac12c523398d61dc413c1e19240ac90c3d1d811bff"
   license "MIT"
 
   depends_on "python@3.12"
@@ -96,8 +96,8 @@ class Aipager < Formula
   end
 
   resource "pygments" do
-    url "https://files.pythonhosted.org/packages/49/2e/ced460408999b33da6b31b0021b0f37d329e202d4169aeb164493778f25b/pygments-2.21.0.tar.gz"
-    sha256 "610ca751c9bc2492b38eb9a38a7fbc93edbbb2d7182edaf34e66ae493dee5c8c"
+    url "https://files.pythonhosted.org/packages/79/ed/5d12f19e8ad5e6a2ba0e1e10cdb1de6ee77a266065dc893645412aeb82bc/pygments-2.21.1.tar.gz"
+    sha256 "53c6f74de0141a082ac434e208b3f467b4698804b75b40e5e1570f331b04243d"
   end
 
   resource "python-telegram-bot" do
