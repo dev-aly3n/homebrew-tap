@@ -3,8 +3,8 @@ class Aipager < Formula
 
   desc "Telegram remote-control daemon for Claude Code CLI sessions"
   homepage "https://github.com/dev-aly3n/aipager"
-  url "https://files.pythonhosted.org/packages/03/16/5468a40e4bd98b03f546d8c6c660fcd6c128eeee50ca4c78b6bc4909fb6d/aipager-1.10.6.tar.gz"
-  sha256 "37709faccbbc7e207d56f9f9a13dc8bc7554cddb2a5436df4ce05afd77d62271"
+  url "https://files.pythonhosted.org/packages/3e/c3/b90b61e201d19deef978fb65ea03c064e61c614dd7046e652ee2d9591324/aipager-1.10.7.tar.gz"
+  sha256 "19021bc0912fd909b0f75c07aaf1ee09f8c50f62e1f27738a3be402b077b44df"
   license "MIT"
 
   depends_on "python@3.12"
