@@ -3,8 +3,8 @@ class Aipager < Formula
 
   desc "Telegram remote-control daemon for Claude Code CLI sessions"
   homepage "https://github.com/dev-aly3n/aipager"
-  url "https://files.pythonhosted.org/packages/0f/97/feb149a68bbedf356b5cbe6f30cc4594d4050a14bff6a5123f9f5a47a67e/aipager-1.10.10.tar.gz"
-  sha256 "e3deef01a5d6dedf557a50adbd511a79c8d683747750b9ea9c0b38e19e324930"
+  url "https://files.pythonhosted.org/packages/57/c4/859f4d6d2fb8196d8a9d36dfe7bf2b71ffab7822c0b3b1b38b1126db74d8/aipager-1.10.11.tar.gz"
+  sha256 "ca43c64b11bf09d4c2efae7e7d0cabe3344e740c6652743e6afbba138053bcc2"
   license "MIT"
 
   depends_on "python@3.12"
@@ -31,8 +31,8 @@ class Aipager < Formula
   end
 
   resource "anyio" do
-    url "https://files.pythonhosted.org/packages/a1/98/7e457a3b014976887a050561955c0b76e1e7e2d6e27b78ecef2ef80518f2/anyio-4.16.0.tar.gz"
-    sha256 "59bb03251907983d1603d27c3087ddb1e93299ea2163adcdba37899a4fb12ffb"
+    url "https://files.pythonhosted.org/packages/ce/19/fa55962e25ecd5e897310590262162001f34e4e3b2f411864d1da59e66e1/anyio-4.17.0.tar.gz"
+    sha256 "2515199c94f945303809de7ec0437b677bee5d6e3900542e3b2d3c437aa39a87"
   end
 
   resource "attrs" do
