@@ -3,8 +3,8 @@ class Aipager < Formula
 
   desc "Telegram remote-control daemon for Claude Code CLI sessions"
   homepage "https://github.com/dev-aly3n/aipager"
-  url "https://files.pythonhosted.org/packages/57/c4/859f4d6d2fb8196d8a9d36dfe7bf2b71ffab7822c0b3b1b38b1126db74d8/aipager-1.10.11.tar.gz"
-  sha256 "ca43c64b11bf09d4c2efae7e7d0cabe3344e740c6652743e6afbba138053bcc2"
+  url "https://files.pythonhosted.org/packages/48/62/ddcaf85b0bf54f944e85e9ed5ecefd1ec805c4fe55e227d3fc80751b1ccd/aipager-1.10.12.tar.gz"
+  sha256 "a6d9ff2988d9ae0a6405de23b1b2f20e45a1f1ac7ac5477f7b849b6034ffd013"
   license "MIT"
 
   depends_on "python@3.12"
@@ -126,8 +126,8 @@ class Aipager < Formula
   end
 
   resource "wcwidth" do
-    url "https://files.pythonhosted.org/packages/26/a7/47de4acf6d05145685a9c8ac9de666af935a1cf491197e8add76d4c4f21d/wcwidth-0.9.6.tar.gz"
-    sha256 "17ed780897b9dcc95eb71324425b2bc0500a6f4d4f2461db6ac4fd212daa3f3c"
+    url "https://files.pythonhosted.org/packages/43/a6/114e50f93bd51e33ab779669147a48df337a1f3e7baf03a4e20000a5ce36/wcwidth-0.9.7.tar.gz"
+    sha256 "162be8bf3bde0e5400e0bac6de3ae27a2b817d9fe6c64f31586b1c6a3cf7d17a"
   end
 
   resource "yarl" do
