@@ -3,8 +3,8 @@ class Aipager < Formula
 
   desc "Telegram remote-control daemon for Claude Code CLI sessions"
   homepage "https://github.com/dev-aly3n/aipager"
-  url "https://files.pythonhosted.org/packages/48/62/ddcaf85b0bf54f944e85e9ed5ecefd1ec805c4fe55e227d3fc80751b1ccd/aipager-1.10.12.tar.gz"
-  sha256 "a6d9ff2988d9ae0a6405de23b1b2f20e45a1f1ac7ac5477f7b849b6034ffd013"
+  url "https://files.pythonhosted.org/packages/cd/a0/29ff6ab2ec3ddf39c1e6422197288efa2e93edc52fc601347dcf91cc40a8/aipager-1.10.13.tar.gz"
+  sha256 "c589736cbcebedd0e7f0c0cf717ba8a5f69fb8f15e7ea7dae67fe85bba7806bf"
   license "MIT"
 
   depends_on "python@3.12"
@@ -36,8 +36,8 @@ class Aipager < Formula
   end
 
   resource "attrs" do
-    url "https://files.pythonhosted.org/packages/9a/8e/82a0fe20a541c03148528be8cac2408564a6c9a0cc7e9171802bc1d26985/attrs-26.1.0.tar.gz"
-    sha256 "d03ceb89cb322a8fd706d4fb91940737b6642aa36998fe130a9bc96c985eff32"
+    url "https://files.pythonhosted.org/packages/66/87/815d4a9039fe91f01dfdc85910dd6abf5ff54b2c31b81b90f7f68c8a0566/attrs-26.2.0.tar.gz"
+    sha256 "6e19876ece1d8bd5020d0b66478b4142e1e24ba33a98e56124f3fec104b5fcb2"
   end
 
   resource "certifi" do
